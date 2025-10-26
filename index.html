@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সাধারণ পূজা পদ্ধতি - সম্পূর্ণ মন্ত্র সংকলন</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans Bengali', 'Kalpurush', Arial, sans-serif;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            line-height: 1.8;
+            color: #2c3e50;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header h1 {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .search-box {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ff6b35;
+            border-radius: 5px;
+            font-size: 16px;
+            font-family: 'Noto Sans Bengali', Arial, sans-serif;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: #f7931e;
+        }
+
+        .nav-menu {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ff6b35;
+            border-radius: 5px;
+            font-size: 16px;
+            font-family: 'Noto Sans Bengali', Arial, sans-serif;
+            background: white;
+            cursor: pointer;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #ff6b35;
+        }
+
+        .section h2 {
+            color: #ff6b35;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ffecd2;
+        }
+
+        .section h3 {
+            color: #f7931e;
+            font-size: 1.4em;
+            margin: 20px 0 10px 0;
+        }
+
+        .mantra {
+            background: #fff9f0;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 3px solid #ff6b35;
+            font-size: 1.1em;
+            line-height: 2;
+        }
+
+        .mantra-title {
+            font-weight: bold;
+            color: #c0392b;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .instruction {
+            background: #e8f8f5;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border-left: 3px solid #16a085;
+            font-style: italic;
+            color: #16a085;
+        }
+
+        .om {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #ff6b35;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            font-size: 24px;
+            display: none;
+            transition: all 0.3s;
+        }
+
+        .back-to-top:hover {
+            background: #f7931e;
+            transform: scale(1.1);
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.4em;
+            }
+            
+            .section {
+                padding: 15px;
+            }
+            
+            .section h2 {
+                font-size: 1.4em;
+            }
+            
+            .mantra {
+                font-size: 1em;
+            }
+        }
+
+        .highlight {
+            background-color: yellow;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>সাধারণ পূজা পদ্ধতি</h1>
+        <p>সম্পূর্ণ মন্ত্র সংকলন</p>
+    </div>
+
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="মন্ত্র অনুসন্ধান করুন..." />
+        </div>
+
+        <div class="nav-menu">
+            <select id="sectionNav" onchange="navigateToSection(this.value)">
+                <option value="">অধ্যায় নির্বাচন করুন</option>
+                <option value="arghya">অর্ঘ্য</option>
+                <option value="madhuparka">পঞ্চামৃত বা মধুপর্ক</option>
+                <option value="agni">অগ্নি জ্বালাবার মন্ত্র</option>
+                <option value="deep">দীপ জ্বালাবার মন্ত্র</option>
+                <option value="dhup">ধূপ জ্বালাবার মন্ত্র</option>
+                <option value="shuddhi">শাপচন্দন শুদ্ধি এবং মৃত্তিকা শুদ্ধি</option>
+                <option value="achaman">আচমন</option>
+                <option value="vishnusmaran">বিষ্ণুস্মরণ</option>
+                <option value="gandhadi">গন্ধাদি অর্চনা</option>
+                <option value="ghanta">ঘন্টাপূজা</option>
+                <option value="suryarghya">সূর্য অর্ঘ্য</option>
+                <option value="swastivachan">স্বস্তিবাচন</option>
+                <option value="swasti">স্বস্তিসূক্ত পাঠ</option>
+                <option value="snangati">স্নানার্থি হরিস্মৃতি স্পর্শন বার্য</option>
+                <option value="panchamrit">পঞ্চময শোধন (বজুঃ)</option>
+                <option value="arghyastapan">সামানযার্ঘ্যস্থাপন</option>
+                <option value="jalshuddhi">অঙ্কুর মুদ্রায় জল স্পর্শন র জলশুদ্ধি</option>
+                <option value="dwar">দ্বারদেবতার পূজা</option>
+                <option value="matrikanyasa">মাতৃকানযাস (মাষভক্ত বলি)</option>
+                <option value="asanshuddhi">আসনশুদ্ধি</option>
+                <option value="digbandhan">দিগবন্ধন</option>
+                <option value="pushpashuddhi">পুষ্পশুদ্ধি</option>
+                <option value="karashuddhi">করশুদ্ধি</option>
+                <option value="bhutashuddhi">ভূতশুদ্ধি</option>
+                <option value="matrikanyasa2">মাতৃকানযাস</option>
+                <option value="karnyasa">করনযাস</option>
+                <option value="anganyasa">অঙ্গনযাস</option>
+                <option value="antahmatrika">অন্তঃমাতৃকানযাস</option>
+                <option value="vyapaknyasa">ব্যাপকনযাস</option>
+                <option value="kalparghya">কল্পার্ঘ্য স্থাপন (কলসের উপর পূজা)</option>
+                <option value="devipuja">দেবীদির পূজা</option>
+                <option value="pranayam">প্রাণায়াম</option>
+                <option value="avahan">দেবীদির আবাহন</option>
+                <option value="gurupuja">শ্রীগুরুপূজা</option>
+                <option value="ganeshpuja">গণেশ পূজা: ষোপচার</option>
+                <option value="shivpuja">শিব পূজা: ষোপচার</option>
+                <option value="durgapuja">জয়দুর্গা পূজা: ষোপচার</option>
+                <option value="kalipuja">কালী পূজা</option>
+                <option value="hanumanpuja">শ্রীশ্রীবজরংবলী পূজার মন্ত্র</option>
+                <option value="bhognivedan">ভোগ নিবেদন পদ্ধতি</option>
+                <option value="anyapuja">অন্যান্য দেবদেবীর পূজা</option>
+                <option value="shanti">শান্তি মন্ত্র পাঠ</option>
+                <option value="visarjan">বিসর্জন</option>
+                <option value="dakshina">দক্ষিণাবর্তয</option>
+                <option value="tandav">শিব তাণ্ডব স্তোত্র</option>
+                <option value="pujawasan">পূজার্বসান</option>
+            </select>
+        </div>
+
+        <!-- অর্ঘ্য -->
+        <div class="section" id="arghya">
+            <h2>অর্ঘ্য</h2>
+            <div class="instruction">
+                চন্দন, জল, পুষ্প, আতপ চাল, কুশ, ততল, দূর্বা, সতিষা, যব।
+            </div>
+        </div>
+
+        <!-- পঞ্চামৃত বা মধুপর্ক -->
+        <div class="section" id="madhuparka">
+            <h2>পঞ্চামৃত বা মধুপর্ক</h2>
+            <div class="instruction">
+                দধি, দুগ্ধ, ঘৃত, মধু, দেশী চিনি, একসঙ্গে মিশ্রিত করিলে মধুপর্ক তৈরি করা হয়।
+            </div>
+            
+            <h3>মধুপর্ক শোধন মন্ত্র</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> মধু বাতা ঋতায়তে মধু ক্ষরন্তি সিন্ধবঃ। মাধ্বীর্নঃ সন্বনষধীঃ।।<br>
+                মধুনক্তমুতোষসো মধুমৎ পার্থিবং রজঃ। মধু দ্যৌরস্তু নঃ পিতা।<br>
+                <span class="om">ওঁ</span> মধুমান্নো বনস্পতিঃ মধুমাঁশ্চন্দ্রমা উতঃ। মাধ্বীর্গা ভবন্তু নঃ।।<br>
+                <span class="om">ওঁ</span> মধু <span class="om">ওঁ</span> মধু <span class="om">ওঁ</span> মধু
+            </div>
+        </div>
+
+        <!-- অগ্নি জ্বালাবার মন্ত্র -->
+        <div class="section" id="agni">
+            <h2>অগ্নি জ্বালাবার মন্ত্র</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> অগ্নিমীলে পুরোহিতং যজ্ঞস্য দেবমৃত্বিজম্। হোতারং রত্নধাতমম্।।
+            </div>
+        </div>
+
+        <!-- দীপ জ্বালাবার মন্ত্র -->
+        <div class="section" id="deep">
+            <h2>দীপ জ্বালাবার মন্ত্র</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> সুপ্রকাশো মহাদীপঃ সর্বতমিমিরাপহঃ।<br>
+                সর্বাহ্যাভ্যন্তরো জ্যোতিঃ দীপোহয়ং প্রতিগৃহ্যতাম্। ইতি দীপঃ।।
+            </div>
+        </div>
+
+        <!-- ধূপ জ্বালাবার মন্ত্র -->
+        <div class="section" id="dhup">
+            <h2>ধূপ জ্বালাবার মন্ত্র</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> বনস্পতিরসোদ্ভূতো গন্ধাঢ্যঃ সুমনোহরঃ।<br>
+                আঘ্রেয়ঃ সর্বদেবানাং ধূপোহয়ং প্রতিগৃহ্যতাম্। ইতি ধূপঃ।।
+            </div>
+        </div>
+
+        <!-- শাপচন্দন শুদ্ধি এবং মৃত্তিকা শুদ্ধি -->
+        <div class="section" id="shuddhi">
+            <h2>শাপচন্দন শুদ্ধি এবং মৃত্তিকা শুদ্ধি</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> অশ্বক্রান্তে রথক্রান্তে বিষ্ণুক্রান্তে বসুন্ধরে।<br>
+                মৃত্তিকে হর মে পাপং যন্ময়া দুষ্কৃতং কৃতম্।।<br><br>
+                
+                নমো মাধবো মাধবো বাচি মাধবো মাধবো হৃদি।<br>
+                স্মরন্তি সাতবঃ সর্বে সর্বকার্যেষু মাধবঃ নমঃ শ্রী মাধবঃ।<br><br>
+                
+                <span class="om">ওঁ</span> বিষ্ণু <span class="om">ওঁ</span> বিষ্ণু <span class="om">ওঁ</span> বিষ্ণু
+            </div>
+        </div>
+
+        <!-- আচমন -->
+        <div class="section" id="achaman">
+            <h2>আচমন</h2>
+            <div class="instruction">
+                প্রথমে মুখে জলের তিনবার তিটা দিয়ে ও মুখে হাত দিয়ে মুখে আচমন করিবেন।<br>
+                তারপর তর্জনী, মধ্যমা ও বৃদ্ধাঙ্গুলি মিলিত করে মুখ স্পর্শ করিবেন।<br>
+                বৃদ্ধাঙ্গুলি ও তর্জনী দ্বারা নাসিকা স্পর্শ করিবেন।<br>
+                বৃদ্ধাঙ্গুলি ও অনামিকা দ্বারা চক্ষুদ্বয় ও পরে কর্ণদ্বয় স্পর্শ করিবেন।<br>
+                বৃদ্ধাঙ্গুলি ও কনিষ্ঠা দ্বারা নাভিদেশ স্পর্শ করিবেন।<br>
+                হতদ্বয় দ্বারা হৃদয় স্পর্শ করিবেন।<br>
+                সমস্ত অঙ্গুলীর দ্বারা মস্তক স্পর্শ করিবেন।<br>
+                অঙ্গুলীর অগ্রভাব দ্বারা বাহুদ্বয় স্পর্শ করিবেন।<br>
+                এবং শুচি হইবেন।
+            </div>
+        </div>
+
+        <!-- বিষ্ণুস্মরণ -->
+        <div class="section" id="vishnusmaran">
+            <h2>বিষ্ণুস্মরণ</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> তদ্বিষ্ণোঃ পরমং পদং সদা পশ্যন্তি সূরয়ঃ দিবীব চক্ষুরাততম্।।<br><br>
+                
+                <span class="om">ওঁ</span> অপবিত্রঃ পবিত্রো বা সর্বাবস্থাং গতোঽপি বা।<br>
+                যঃ স্মরেৎ পুণ্ডরীকাক্ষং স বাহ্যাভ্যন্তরঃ শুচিঃ।।<br><br>
+                
+                নমো মাধব মাধব বাচি, মাধব মাধব হৃদি।<br>
+                মাধব মাধব স্মরন্তি সাতবঃ সর্বে সর্বকার্যেষু শ্রী মাধবঃ শ্রী মাধবঃ শ্রী মাধবম্।।
+            </div>
+            
+            <h3>সাধারণের বিষ্ণুস্মরণ</h3>
+            <div class="mantra">
+                নমঃ সর্বমঙ্গলমঙ্গলয়ং বরদবরয়ং বরদং শুভম্।<br>
+                নারায়ণং নমস্কৃত্য সর্বকর্মারবিকারয়েৎ।<br><br>
+                
+                নমো বিষ্ণুঃ, নমো বিষ্ণুঃ, নমো বিষ্ণুঃ।<br><br>
+                
+                নমঃ শঙ্খচক্রগদাং বিষ্ণুং চতুর্ভুর্জং পীতবাসসম্।<br>
+                প্রারম্ভে কর্মণাং বিপ্রঃ পুণ্ডরীকং স্মরেদ্ধরিম্।।
+            </div>
+        </div>
+
+        <!-- গন্ধাদি অর্চনা -->
+        <div class="section" id="gandhadi">
+            <h2>গন্ধাদি অর্চনা</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> এতেভ্যো গন্ধাদিভ্যো নমঃ।<br>
+                এতে গন্ধপুষ্পে গন্ধাদিভ্যো নমঃ।<br>
+                এতদত্রিপতয়ে দেবায় ভগবতে বিষ্ণবে নমঃ।।<br>
+                সম্প্রদানায় পূজনীয়দেবতাদিভ্যো নমঃ।।
+            </div>
+        </div>
+
+        <!-- ঘন্টাপূজা -->
+        <div class="section" id="ghanta">
+            <h2>ঘন্টাপূজা</h2>
+            <div class="instruction">
+                গন্ধপুষ্প দ্বারা সাধারণ ঘন্টার পূজা করিবেন -
+            </div>
+            <div class="mantra">
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> জয়ধ্বনিমন্ত্রমাতে স্বাহা।
+            </div>
+        </div>
+
+        <!-- সূর্য অর্ঘ্য -->
+        <div class="section" id="suryarghya">
+            <h2>সূর্য অর্ঘ্য</h2>
+            <div class="instruction">
+                (কুশাসনে জল তিল দূর্বা আতপ চাল জবা ফুল নিয়ে অর্ঘ্য পাত্রে দরিবে)
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> এতস্মে অর্ঘ্যায় নমঃ।।<br><br>
+                
+                <div class="instruction">(জলের তিটা দিয়ে)</div>
+                এতে গন্ধপুষ্পে অর্ঘ্যায় নমঃ।।<br><br>
+                
+                <div class="instruction">(অর্ঘ্যে পুষ্পাঞ্জলি দিয়ে)</div>
+                এতে গন্ধপুষ্পে অত্রিপতয়ে দেবায় বিষ্ণবে নমঃ।।<br><br>
+                
+                <div class="instruction">(অর্ঘ্যে জলের তিটা)</div>
+                সম্প্রদানায় শ্রীং হ্রীং সূর্যায় নমঃ।<br><br>
+                
+                <div class="instruction">(অর্ঘ্য হাতে নিয়ে)</div>
+                নমো বিবস্বতে ব্রহ্মণে ভাস্করায় বিষ্ণতেজিসে জগৎসবিত্রে শুচয়ে<br>
+                সবিত্রে কর্মদায়িনে এষোঽর্ঘ্যঃ নমো ভগবতে শ্রী সূর্যায় নমঃ।।
+            </div>
+            
+            <h3>সূর্য প্রণাম</h3>
+            <div class="mantra">
+                জবাকুসুমসঙ্কাশং কাশ্যপেয়ং মহাদ্যুতিম্।<br>
+                ধ্বান্তারিং সর্বপাপঘ্নং প্রণতোঽস্মি দিবাকরম্।।
+            </div>
+        </div>
+
+        <!-- স্বস্তিবাচন -->
+        <div class="section" id="swastivachan">
+            <h2>স্বস্তিবাচন</h2>
+            <div class="instruction">
+                পরে গন্ধপুষ্পাদি দ্বারা ব্রাহ্মণত্রয়ের পূজা করিয়া তাহাদিগের হতে তণ্ডুল প্রদানঙ্গের করজোড়ে পাঠ করিবেন।
+            </div>
+            <div class="mantra">
+                "<span class="om">ওঁ</span> কবিরয়েঽস্মিন্ অমুককর্মণি <span class="om">ওঁ</span> পুণ্যাহং ভবন্তো ব্রুবন্তু।" ইহা তিনবার পাঠ করিবেন।
+            </div>
+            <div class="instruction">
+                ব্রাহ্মণগণও নিজ নিজ হতস্তে আতপ চাউল পতিত্যাগ করিতে করিতে তিনবার পাঠ করিবেন
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> পুণ্যাহম্ <span class="om">ওঁ</span> পুণ্যাহম্ <span class="om">ওঁ</span> পুণ্যাহম্।।
+            </div>
+            
+            <div class="mantra">
+                "<span class="om">ওঁ</span> কবিরয়েঽস্মিন্ অমুককর্মণি -- <span class="om">ওঁ</span> স্বস্তি ভবন্তো ব্রুবন্তু।"
+            </div>
+            <div class="instruction">
+                ইহা তিনবার পাঠ করিলে পূর্ববৎ আতপ চাউল বিকীর্ণ করিতে করিতে ব্রাহ্মণগণ তিনবার পাঠ করিবেন
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> স্বস্তি <span class="om">ওঁ</span> স্বস্তি <span class="om">ওঁ</span> স্বস্তি।
+            </div>
+            
+            <div class="mantra">
+                "<span class="om">ওঁ</span> কবিরয়েঽস্মিন্ অমুককর্মণি --- <span class="om">ওঁ</span> ঋদ্ধিং ভবন্তো ব্রুবন্তু।"
+            </div>
+            <div class="instruction">
+                ইহা পূর্ববৎ তিনবার পাঠ করিলে ব্রাহ্মণগণ হতস্তে চাউল পতিত্যাগ করিতে করিতে পাঠ করিবেন
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ঋদ্ধ্যতাম্ <span class="om">ওঁ</span> ঋদ্ধ্যতাম্ <span class="om">ওঁ</span> ঋদ্ধ্যতাম্।
+            </div>
+        </div>
+
+        <!-- স্বস্তিসূক্ত পাঠ -->
+        <div class="section" id="swasti">
+            <h2>স্বস্তিসূক্ত পাঠ</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> স্বস্তি ন ইন্দ্রো বৃদ্ধশ্রবাঃ স্বস্তি নঃ পূষা বিশ্বেবেদাঃ। স্বস্তি নস্তার্ক্ষ্যো অরিষ্টনেমিঃ, স্বস্তি নো<br>
+                বৃহস্পতিরদাতু।।<br><br>
+                
+                <span class="om">ওঁ</span> গবানাগ গবপতিং হবামহে, প্রিয়ানাগ প্রিয়পতিং হবামহে নিরীনাগ নিরিপতিং<br>
+                হবামহে। গোসে মম। <span class="om">ওঁ</span> স্বস্তি, <span class="om">ওঁ</span> স্বস্তি, <span class="om">ওঁ</span> স্বস্তি।
+            </div>
+        </div>
+
+        <!-- স্নানার্থি হরিস্মৃতি স্পর্শন বার্য -->
+        <div class="section" id="snangati">
+            <h2>স্নানার্থি হরিস্মৃতি স্পর্শন বার্য</h2>
+            <div class="mantra">
+                বিষ্ণুরোঁ তৎসৎ অদ্য অমুকে মাসি অমুকরাশিস্থে ভাস্করে অমুকে পক্ষে অমুকতিথৌ<br>
+                অমুকবোসরঃ শ্রী অমুকদেশর্মা ঐহিকনৈহিকজন্মজন্মান্তরীয়দিনব্রতপাপক্ষয়কামঃ গঙ্গাস্নানকর্মাহং<br>
+                করিষ্যে।।
+            </div>
+        </div>
+
+        <!-- পঞ্চময শোধন (বজুঃ) -->
+        <div class="section" id="panchamrit">
+            <h2>পঞ্চময শোধন (বজুঃ)</h2>
+            <div class="mantra">
+                <div class="mantra-title">শামূত্রঃ</div>
+                <span class="om">ওঁ</span> ভূর্ভুবঃ স্বঃ তৎসবিতুর্বরেণ্যং ভর্গো দেবস্য ধীমহি ধিয়ো যো নঃ প্রচোদয়াৎ।<br><br>
+                
+                <div class="mantra-title">শাময়ঃ</div>
+                গন্ধদ্বারাং দুরাদর্ষাং নিত্যপুষ্টাং করীষিণীম্। ঈশ্বরীং সর্বভূতানাং তামিহোপহ্বয়ে<br>
+                শ্রিয়ম্।<br><br>
+                
+                <div class="mantra-title">দধিঃ</div>
+                <span class="om">ওঁ</span> দধিক্রাণ্ণো অকারিষং জিষ্ণোরশ্বস্য বাজিনঃ। সুরভি নো মুখো করৎ প্র ণ<br>
+                আয়ুংষি তারিষৎ।।<br><br>
+                
+                <div class="mantra-title">দুগ্ধঃ</div>
+                <span class="om">ওঁ</span> আ পয়স্ব সমেতু দে বিশ্বতঃ সোম বৃষ্ণিয়ম্। ভবা বাজস্য সংগথে।।<br><br>
+                
+                <div class="mantra-title">ঘৃতঃ</div>
+                <span class="om">ওঁ</span> দেজোঽসি শুক্রমসি অমৃতমসি ঘাম নামাসি। প্রিয়ং দেবানামুতামৃষ্যং দেবযজনমসি।।<br><br>
+                
+                <div class="mantra-title">কুণাগবঃ</div>
+                <span class="om">ওঁ</span> দেবস্য ত্বা সবিতুঃ প্রসবেঽশ্বিনোর্বাহুভ্যাম্। পূষ্ণো হস্তাভ্যামাদদে।।
+            </div>
+        </div>
+
+        <!-- সামানযার্ঘ্যস্থাপন -->
+        <div class="section" id="arghyastapan">
+            <h2>সামানযার্ঘ্যস্থাপন</h2>
+            <div class="instruction">
+                কোশা সতহিয়ে ত্রিকোণ বৃত্ত চতুষ্কোণ বা অঙ্কন করিয়া চারকোণে একটি করে পুষ্পঃ
+            </div>
+            <div class="mantra">
+                এতে গন্ধপুষ্পে আধারশক্তয়ে নমঃ।<br>
+                এতে গন্ধপুষ্পে কূর্মায় নমঃ।<br>
+                এতে গন্ধপুষ্পে অনন্তায় নমঃ।<br>
+                এতে গন্ধপুষ্পে পৃথিব্যে নমঃ।<br><br>
+                
+                <div class="instruction">(মণ্ডলের উপরে কোশা স্থাপন পূর্বক, কোশার উপরে বিল্বপত্র দূর্বা রক্তবর্ণ পুষ্প দিয়ে)</div>
+                এতে গন্ধপুষ্পে অং অগ্নিমণ্ডলায় দশকলাত্মনে নমঃ।<br>
+                এতে গন্ধপুষ্পে উং সোমমণ্ডলায় ষোড়শকলাত্মনে নমঃ।<br>
+                এতে গন্ধপুষ্পে মং রবিমণ্ডলায় দশকলাত্মনে নমঃ।<br><br>
+                
+                <span class="om">ওঁ</span> হ্রীং জলায় নমঃ। <div class="instruction">(কোশার জলে পুষ্পাঞ্জলি দেবেন)</div>
+            </div>
+        </div>
+
+        <!-- অঙ্কুর মুদ্রায় জল স্পর্শন র জলশুদ্ধি -->
+        <div class="section" id="jalshuddhi">
+            <h2>অঙ্কুর মুদ্রায় জল স্পর্শন র জলশুদ্ধি</h2>
+            <div class="mantra">
+                গঙ্গে চ যমুনে চৈব গোদাবরি সরস্বতি নর্মদে। সিন্ধু কাবেরি জলেঽস্মিন্ সন্নিধিং কুরু।।<br><br>
+                
+                <div class="instruction">'<span class="om">ওঁ</span>' মন্ত্রে জলে গন্ধপুষ্প দিয়া 'বং' মন্ত্রে রেনুমুদ্রা দেখাইয়া মৎস্যমুদ্রা দ্বারা ঢাকিয়া নিজের<br>
+                "বীজমন্ত্র দেবার জপ করিবেন।"</div><br>
+                
+                জলশুদ্ধির পর ঐ জল বিল্বপত্র দ্বারা পূজার উপাচারে ও নিজের মাথায় তিটাইবেন।
+            </div>
+        </div>
+
+        <!-- দ্বারদেবতার পূজা -->
+        <div class="section" id="dwar">
+            <h2>দ্বারদেবতার পূজা</h2>
+            <div class="mantra">
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> ক্ষেত্রপালায় নমঃ।।<br>
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> গণেশায় নমঃ।।<br>
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> মহালক্ষ্যে নমঃ।।<br>
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> দ্বারদেবতাগণেভ্যো নমঃ।।<br><br>
+                
+                <div class="mantra-title">আবাহনঃ</div>
+                <span class="om">ওঁ</span> দ্বারদেবতাগবাঃ ইহাগচ্ছত ইহাগচ্ছত ইহতিষ্ঠত ইহতিষ্ঠত ইহসন্নিহিতা ভবত<br>
+                ইহসন্নিরুধ্যধ্বম্ অত্রাস্তিষ্ঠানং কুরুত মম পূজাং গৃহ্ণীত।
+            </div>
+        </div>
+
+        <!-- মাতৃকানযাস (মাষভক্ত বলি) -->
+        <div class="section" id="matrikanyasa">
+            <h2>মাতৃকানযাস (মাষভক্ত বলি)</h2>
+            <div class="instruction">
+                কৃতাঞ্জলি হয়ে পাঠ-
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> অস্য মাতৃকামন্ত্রস্য ব্রহ্মা ঋষির্গায়ত্রীচ্ছন্দা দেবী মাতৃকাসরস্বতী দেবতা, হলো বীজানি<br>
+                স্বরাঃ শক্তয়ঃ অব্যক্তং কীলকং সর্বাভীষ্টসিদ্ধয়ে লিপিন্যাসে বিনিয়োগঃ।<br><br>
+                
+                <div class="instruction">তত্ত্বমুদ্রায় স্পর্শ করে বলবেঃ</div><br>
+                
+                <div class="mantra-title">মস্তকে -</div> <span class="om">ওঁ</span> ব্রহ্মণে ঋষয়ে নমঃ;<br>
+                <div class="mantra-title">মুখে-</div> <span class="om">ওঁ</span> গায়ত্রীচ্ছন্দসে নমঃ;<br>
+                <div class="mantra-title">হৃদয়ে -</div> <span class="om">ওঁ</span> মাতৃকাসরস্বত্যে দেবতায়ে নমঃ;<br>
+                <div class="mantra-title">মূলাধারে-</div> <span class="om">ওঁ</span> হলোভ্যো বীজেভ্যো নমঃ;<br>
+                <div class="mantra-title">পাদদ্বয়ে -</div> <span class="om">ওঁ</span> স্বরেভ্যঃ শক্তিভ্যো নমঃ;<br>
+                <div class="mantra-title">সর্বাঙ্গে -</div> <span class="om">ওঁ</span> অব্যক্তকীলকায় নমঃ।
+            </div>
+        </div>
+
+        <!-- আসনশুদ্ধি -->
+        <div class="section" id="asanshuddhi">
+            <h2>আসনশুদ্ধি</h2>
+            <div class="instruction">
+                (আসনের নিচে ত্রিকোণ বৃত্ত চতুষ্কোণ বা অঙ্কন করে)
+            </div>
+            <div class="mantra">
+                এতে গন্ধপুষ্পে আধারশক্তয়ে নমঃ।<br><br>
+                
+                <div class="instruction">(আসনের উপরে)</div>
+                এতে গন্ধপুষ্পে অস্য আসনায় নমঃ।।<br><br>
+                
+                <div class="instruction">(আসনে হাত রেখে):</div>
+                <span class="om">ওঁ</span> অস্য আসনোপবেশনমন্ত্রস্য মেরুপৃষ্ঠ ঋষিঃ সুতলং চন্দো কূর্মো<br>
+                দেবতা অস্য আসনোপবেশনে বিনিয়োগঃ।।<br><br>
+                
+                <div class="mantra-title">বরজাপে:</div>
+                <span class="om">ওঁ</span> পৃথিব্যাং ধৃতা লোকা দেবী ত্বং বিষ্ণুনা ধৃতা। ত্বঞ্চ ধারয় মাং নিত্যং<br>
+                পবিত্রং কুরু চাসনম্।
+            </div>
+        </div>
+
+        <!-- দিগবন্ধন -->
+        <div class="section" id="digbandhan">
+            <h2>দিগবন্ধন</h2>
+            <div class="mantra">
+                <div class="mantra-title">(বামে)</div> গুরুভ্যো নমঃ পরমগুরুভ্যো নমঃ পরাপরগুরুভ্যো নমঃ পরমেষ্ঠিগুরুভ্যো নমঃ<br>
+                <div class="mantra-title">(দক্ষিণে)</div> গণেশায় নমঃ<br>
+                <div class="mantra-title">(ঊর্ধ্বে)</div> ব্রহ্মণে নমঃ<br>
+                <div class="mantra-title">(অধুঃ)</div> অনন্তায় নমঃ<br>
+                <div class="mantra-title">(পশ্চাতে)</div> ক্ষেত্রপালায় নমঃ<br>
+                <div class="mantra-title">(সম্মুখে)</div> ভগবতে বিষ্ণবে নারায়ণায় নমঃ<br>
+                <div class="mantra-title">(মধ্যে)</div> বিশ্বকর্মণে নমঃ।।
+            </div>
+        </div>
+
+        <!-- পুষ্পশুদ্ধি -->
+        <div class="section" id="pushpashuddhi">
+            <h2>পুষ্পশুদ্ধি</h2>
+            <div class="instruction">
+                (পুষ্পে চন্দন মাখিয়ে হাত রেখে)
+            </div>
+            <div class="mantra">
+                পুষ্পে পুষ্পে মহাপুষ্পে সুপুষ্পে পুষ্পসম্ভবে। পুষ্পচয়াবকীর্ণে চ তে হুং ফট্ স্বাহা।।
+            </div>
+        </div>
+
+        <!-- করশুদ্ধি -->
+        <div class="section" id="karashuddhi">
+            <h2>করশুদ্ধি</h2>
+            <div class="instruction">
+                একটি রক্তবর্ণ পুষ্প গ্রহণ করিয়া <span class="om">ওঁ</span> মন্ত্রে করদ্বয় দ্বারা পেষণ করিয়া "হে সৌ" মন্ত্রে ঐ<br>
+                পুষ্প ঈশান কোণে ফেলিবেন।
+            </div>
+        </div>
+
+        <!-- ভূতশুদ্ধি -->
+        <div class="section" id="bhutashuddhi">
+            <h2>ভূতশুদ্ধি</h2>
+            <div class="instruction">
+                স্বক্রোড়ে বাম হাতের উপর ডান হাত চিৎভাবে স্থাপন করে নিনোক্ত মন্ত্র পাঠ করবেন -
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ভূতশৃঙ্খটাচ্ছিদঃ সুষুম্নাপথেন জীবশিবং পরমশিবপদে যোজয়ামি স্বাহা।।১।।<br>
+                <span class="om">ওঁ</span> য়ং লিঙ্গশরীরং শোষয় শোষয় স্বাহা।।২।।<br>
+                <span class="om">ওঁ</span> রং সংকোচশরীরং দহ দহ স্বাহা।।৩।।<br>
+                <span class="om">ওঁ</span> পরমশিবঃ সুষুম্নাপথেন মূলশৃঙ্খটমুল্লেসাল্লস জ্বল জ্বল প্রজ্বল প্রজ্বল সোঽহং হংসঃ স্বাহা।।<br><br>
+                
+                <div class="instruction">এখানে, পূজক যে দেবতার পূজা করতে অগ্রসর, তিনি স্বয়ং সেই দেবতায় রূপান্তরিত<br>
+                হয়েছেন, এরূপ দৃঢ় ভাবনা করতে হবে।</div>
+            </div>
+        </div>
+
+        <!-- মাতৃকানযাস -->
+        <div class="section" id="matrikanyasa2">
+            <h2>মাতৃকানযাস</h2>
+            <div class="mantra">
+                অস্য মাতৃকামন্ত্রস্য ব্রহ্মা ঋষির্গায়ত্রীচ্ছন্দঃ, মাতৃকাসরস্বতী দেবতা, হলো বীজানি, স্বরাঃ<br>
+                শক্তয়ঃ লিপিন্যাসবিনিয়োগঃ -<br><br>
+                
+                <div class="mantra-title">(শিরসি)</div> <span class="om">ওঁ</span> ব্রহ্মণে ঋষয়ে নমঃ<br>
+                <div class="mantra-title">(মুখে)</div> গায়ত্রীচন্দসে নমঃ<br>
+                <div class="mantra-title">(হৃদি)</div> মাতৃকাসরস্বত্যে দেবতায়ে নমঃ<br>
+                <div class="mantra-title">(গুহ্যে)</div> <span class="om">ওঁ</span> হলোভ্যো বীজেভ্যো নমঃ<br>
+                <div class="mantra-title">(পাদয়োঃ)</div> <span class="om">ওঁ</span> স্বরেভ্যঃ শক্তিভ্যো নমঃ<br>
+                <div class="mantra-title">(সর্বাঙ্গে)</div> <span class="om">ওঁ</span> অব্যক্তায় কীলকায় নমঃ।।
+            </div>
+        </div>
+
+        <!-- করনযাস -->
+        <div class="section" id="karnyasa">
+            <h2>করনযাস</h2>
+            <div class="mantra">
+                <div class="instruction">উভয় হাতের তর্জনী সেই সেই হাতের অঙ্গুষ্ঠ পৃষ্ঠে দিয়ে বলবে-</div>
+                অং কং খং গং ঘং ঙং<br>
+                আং অঙ্গুষ্ঠাভ্যাং নমঃ।<br><br>
+                
+                <div class="instruction">উভয় হাতের অঙ্গুষ্ঠ উভয় হাতের তর্জনীর পৃষ্ঠে দিয়ে পাঠ করবে-</div>
+                ইং চং ছং জং ঝং<br>
+                ঞং ঈং তর্জনীভ্যাং স্বাহা।<br><br>
+                
+                <div class="instruction">উভয় হাতের অঙ্গুষ্ঠ উভয় হাতের মধ্যমার পৃষ্ঠে দিয়ে পাঠ করবে-</div>
+                উং টং ঠং ডং ঢং<br>
+                ণং ঊং মধ্যমাভ্যাং বষট্।<br><br>
+                
+                <div class="instruction">উভয় হাতের অঙ্গুষ্ঠ উভয় হাতের অনামিকার পৃষ্ঠে রেখে পাঠ করবে-</div>
+                ঋং তং থং দং<br>
+                ধং নং ঋং অনামিকাভ্যাং হুম্।<br><br>
+                
+                <div class="instruction">উভয় হাতের অঙ্গুষ্ঠ উভয় হাতের কনিষ্ঠার পৃষ্ঠে দিয়ে পাঠ করবে-</div>
+                ঌং পং ফং বং<br>
+                ভং মং ঌং কনিষ্ঠাভ্যাং বৌষট্।<br><br>
+                
+                এং ঐং ওং ঔং অং অঃ যং রং লং বং শং ষং সং হং ক্ষং করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্ - এই<br>
+                মন্ত্র পাঠ করে ডান হাতের যুক্ত তর্জনী ও মধ্যমা দ্বারা বাম হাতের তল ও পৃষ্ঠ স্পর্শ<br>
+                করে বাম করতলে তালি দিবেন।
+            </div>
+        </div>
+
+        <!-- অঙ্গনযাস -->
+        <div class="section" id="anganyasa">
+            <h2>অঙ্গনযাস</h2>
+            <div class="mantra">
+                <div class="instruction">ডান হাতের তর্জনী, মধ্যমা ও অনামিকার অগ্রভাদ্বারা বক্ষঃস্থল স্পর্শন করে পাঠ<br>
+                করবে -</div>
+                অং কং খং গং ঘং ঙং আং হৃদয়ায় নমঃ।<br><br>
+                
+                ইং চং ছং জং ঝং ঞং ঈং শিরসে স্বাহা - <div class="instruction">মন্ত্রে তর্জনী ও মধ্যমার অগ্রভাগ দ্বারা<br>
+                মস্তক;</div><br><br>
+                
+                উং টং ঠং ডং ঢং ণং ঊং শিখায়ে বষট্ - <div class="instruction">মন্ত্রে বৃদ্ধাঙ্গুষ্ঠর দ্বারা শিখা;</div><br><br>
+                
+                ঋং তং থং দং ধং নং ঋং কবচায় হুম্ - <div class="instruction">মন্ত্রে ডান হাতের পঞ্চাঙ্গুলির অগ্রভাদ্বারা<br>
+                বাম বাহুমূল এবং বাম হাতের পঞ্চাঙ্গুলির অগ্রভাদ্বারা ডান বাহুমূল;</div><br><br>
+                
+                ঌং পং ফং বং ভং মং ঌং নেত্রত্রয়ায় বৌষট্ - <div class="instruction">মন্ত্রে তর্জনী, মধ্যমা ও অনামিকার<br>
+                অগ্রভাদ্বারা যথাক্রমে দক্ষিণ নেত্র, ঊর্ধ্ব নেত্র (নাসামূল) ও বাম নেত্র স্পর্শ করবে।</div><br><br>
+                
+                এং ঐং ওং ঔং অং অঃ য়ং রং লং বং শং ষং সং হং ক্ষং করতলপৃষ্ঠাভ্যাং অস্ত্রায়<br>
+                ফট্ - <div class="instruction">মন্ত্রে ডান হাতের যুক্ত তর্জনী ও মধ্যমা দ্বারা বাম হাতের তল ও পৃষ্ঠ স্পর্শন করে<br>
+                বাম করতলে তালি দিবে।</div>
+            </div>
+        </div>
+
+        <!-- অন্তঃমাতৃকানযাস -->
+        <div class="section" id="antahmatrika">
+            <h2>অন্তঃমাতৃকানযাস</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> আধারে লিঙ্গে নাভৌ হৃদয়সরসিজে তালুমূলে ললাটে।<br>
+                দ্বিপত্রে ষোড়শাধারে দ্বাদশদলকমলে দ্বাদশাধারে চতুষ্কে।<br>
+                গোসাধারে গর্গরমধ্যে ড ফ ক-ঠ সহিতে কণ্ঠদেশে স্বরাগাং, হং ক্ষং তত্ত্বার্থযুক্তং সকলদলগতং<br>
+                গর্গরূপং নমামি।।<br><br>
+                
+                অং আং ইং ঈং উং ঊং ঋং ঋং লৃং লং এং ঐং ওং ঔং অং অঃ <div class="instruction">(ইতি গণে)।</div><br>
+                কং খং গং ঘং ঙং চং ছং জং ঝং ঞং টং ঠং নমঃ <div class="instruction">(ইতি হৃদয়ে)।</div><br>
+                ডং ঢং ণং তং থং দং ধং নং পং ফং <div class="instruction">(ইতি নাভৌ)।</div><br>
+                বং ভং মং য়ং রং লং নমঃ <div class="instruction">(ইতি লিঙ্গমূলে)।</div><br>
+                গং শং ষং সং নমঃ <div class="instruction">(ইতি মূলাধারে)।</div><br>
+                হং ক্ষং <div class="instruction">(ইতি ভ্রূমধ্যে)।</div>
+            </div>
+        </div>
+
+        <!-- ব্যাপকনযাস -->
+        <div class="section" id="vyapaknyasa">
+            <h2>ব্যাপকনযাস</h2>
+            <div class="mantra">
+                হ্রীং মূলমন্ত্রে।। <div class="instruction">(পাদদেশ থেকে শিরোদেশ পর্যন্ত <span class="om">ওঁ</span> হ্রীং <span class="om">ওঁ</span> সর্বাঙ্গে পাঁচ সাত বা নয় বার<br>
+                সঞ্চালন করিবেন অতঃপর ধ্যানীমুদ্রা প্রদর্শন করিবেন)</div>
+            </div>
+        </div>
+
+        <!-- কল্পার্ঘ্য স্থাপন (কলসের উপর পূজা) -->
+        <div class="section" id="kalparghya">
+            <h2>কল্পার্ঘ্য স্থাপন (কলসের উপর পূজা)</h2>
+            <div class="mantra">
+                <span class="om">ওঁ</span> মং রবিমণ্ডলায় দশকলাত্মনে নমঃ।<br>
+                <span class="om">ওঁ</span> অং অর্কমণ্ডলায় দ্বাদশকলাত্মনে নমঃ।<br>
+                <span class="om">ওঁ</span> উং সোমমণ্ডলায় ষোড়শকলাত্মনে নমঃ।<br><br>
+                
+                <div class="instruction">(শঙ্খে জলে তীর্থাবাহন)</div>
+                গঙ্গে চ য়মুনে চৈব গোদাবরি সরস্বতি নর্মদে। সিন্ধু কাবেরি<br>
+                জলেঽস্মিন্ সন্নিধিং কুরু।।<br><br>
+                
+                গণেশাদিপঞ্চদেবগণেভ্যো ইহাগচ্ছত, ইহাগচ্ছত, ইহতিষ্ঠত, ইহতিষ্ঠত, ইহ সন্নিহিতা ভবত,<br>
+                অত্রাস্তিষ্ঠানং কুরুত, মম পূজাং গৃহ্ণীত।<br><br>
+                
+                <div class="instruction">অতঃপর 'হুং' মন্ত্রে অবগুণ্ঠন মুদ্রা 'বৌষট্' মন্ত্রে বলিনী মুদ্রা শঙ্খজলে দেখাইয়া দেবীর<br>
+                পূজা করিবেন।</div>
+            </div>
+        </div>
+
+        <!-- দেবীদির পূজা -->
+        <div class="section" id="devipuja">
+            <h2>দেবীদির পূজা</h2>
+            <div class="mantra">
+                এতে গন্ধপুষ্পে শ্রীগুরবে নমঃ।<br>
+                এতে গন্ধপুষ্পে শ্রীগণেশায় নমঃ।<br>
+                এতে গন্ধপুষ্পে শিবায় নমঃ।<br>
+                এতে গন্ধপুষ্পে শ্রী সূর্যায় নমঃ।<br>
+                এতে গন্ধপুষ্পে নারায়ণায় নমঃ।<br>
+                এতে গন্ধপুষ্পে শ্রী জয়দুর্গায়ে নমঃ।<br>
+                এতে গন্ধপুষ্পে আদিত্যাদিনবগ্রহেভ্যো নমঃ।<br>
+                এতে গন্ধপুষ্পে ইন্দ্রাদিদশদিকপালেভ্যো নমঃ।<br>
+                এতে গন্ধপুষ্পে কালয়াদিদশমহাবিদ্যাভ্যো নমঃ।<br>
+                এতে গন্ধপুষ্পে মৎস্যাদিদশাবতারেভ্যো নমঃ।<br>
+                এতে গন্ধপুষ্পে সর্বেভ্যো দেবেভ্যো নমঃ।<br>
+                এতে গন্ধপুষ্পে সর্বাভ্যো দেবীভ্যো নমঃ।
+            </div>
+        </div>
+
+        <!-- প্রাণায়াম -->
+        <div class="section" id="pranayam">
+            <h2>প্রাণায়াম</h2>
+            <div class="mantra">
+                ঐং হ্রীং শ্রীং ঐং ঐং হ্রীং শ্রীং বা হ্রীং মূলমন্ত্রে। দক্ষিণ নাসাপুট টিপে বাম নাসাপুট<br>
+                দিয়ে শ্বাস নিতে নিতে (৮ বার) (পূরক) উভয় নাসাপুট টিপে হ্রীং শ্রীং -(৩২ বার)<br>
+                (কুম্ভক) বাম নাসাপুট টিপে দক্ষিণ নাসাপুট দিয়ে বায়ুত্যাগ করতে করতে (১৬ বার)<br>
+                (রেচক)।
+            </div>
+        </div>
+
+        <!-- দেবীদির আবাহন -->
+        <div class="section" id="avahan">
+            <h2>দেবীদির আবাহন</h2>
+            <div class="mantra">
+                গণেশাদিপঞ্চদেবগণেভ্যো ইহাগচ্ছত, ইহাগচ্ছত, ইহতিষ্ঠত, ইহতিষ্ঠত, ইহ সন্নিহিতা ভবত,<br>
+                অত্রাস্তিষ্ঠানং কুরুত, মম পূজাং গৃহ্ণীত।।
+            </div>
+        </div>
+
+        <!-- শ্রীগুরুপূজা -->
+        <div class="section" id="gurupuja">
+            <h2>শ্রীগুরুপূজা</h2>
+            
+            <h3>ধ্যান</h3>
+            <div class="instruction">
+                কূর্মমুদ্রায় হতে সচন্দন পুষ্প লইয়া ধ্যান করতে হবে
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ব্রহ্মানন্দং পরমসুখদং কেবলং জ্ঞানমূর্তিং<br>
+                দ্বন্দ্বাতীতং গগনসদৃশং তত্ত্বমস্যাদিলক্ষ্যম্।<br>
+                একং নিত্যং বিমলমচলং সর্বধীসাক্ষিভূতং<br>
+                ভাবাতীতং ত্রিগুণরহিতং সদ্গুরুং তং নমামি।।<br><br>
+                
+                <div class="instruction">এই প্রকারে ধ্যান করে হাতের ফুল সামনের তাম্রপাত্রে জলে বা শিবের উপর স্থাপন<br>
+                করে শ্রীগুরুর সাক্ষাৎ উপস্থিত চিন্তা করে পূজা করতে হবে।</div>
+            </div>
+            
+            <h3>পূজা</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> এষ গন্ধঃ শ্রীগুরবে নমঃ।<br>
+                <span class="om">ওঁ</span> ইদং সচন্দনপুষ্পং শ্রীগুরবে নমঃ।<br>
+                <span class="om">ওঁ</span> ইদং সচন্দনবিল্বপত্রং শ্রীগুরবে নমঃ।<br>
+                <span class="om">ওঁ</span> এষ ধূপঃ শ্রীগুরবে নমঃ।<br>
+                <span class="om">ওঁ</span> এষ দীপঃ শ্রীগুরবে নমঃ।<br>
+                <span class="om">ওঁ</span> ইদং নিবেদ্যং শ্রীগুরবে নমঃ।
+            </div>
+            
+            <h3>প্রণাম</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> অখণ্ডমণ্ডলাকারং ব্যাপ্তং যেন চরাচরম্।<br>
+                তৎপদং দর্শিতং যেন তস্মৈ শ্রীগুরবে নমঃ।।
+            </div>
+        </div>
+
+        <!-- গণেশ পূজা: ষোপচার -->
+        <div class="section" id="ganeshpuja">
+            <h2>গণেশ পূজা: ষোপচার</h2>
+            
+            <h3>করনযাস</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> গাং অঙ্গুষ্ঠাভ্যাং নমঃ<br>
+                <span class="om">ওঁ</span> গীং তর্জনীভ্যাং স্বাহা।<br>
+                <span class="om">ওঁ</span> গূং মধ্যমাভ্যাং বষট্।।<br>
+                <span class="om">ওঁ</span> বিং অনামিকাভ্যাং হুম্।<br>
+                <span class="om">ওঁ</span> বৌং কনিষ্ঠাভ্যাং বৌষট্।<br>
+                <span class="om">ওঁ</span> গঃ করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্।
+            </div>
+            
+            <h3>অঙ্গনযাস</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> গাং হৃদয়ায় নমঃ।<br>
+                <span class="om">ওঁ</span> গীং শিরসে স্বাহা।<br>
+                <span class="om">ওঁ</span> গূং শিখায়ে বষট্।<br>
+                <span class="om">ওঁ</span> বিং কবচায় হুম্।<br>
+                <span class="om">ওঁ</span> বৌং নেত্রত্রয়ায় বৌষট্।<br>
+                <span class="om">ওঁ</span> গঃ করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্।
+            </div>
+            
+            <h3>ধ্যান</h3>
+            <div class="instruction">
+                কূর্মমুদ্রায় পুষ্প গ্রহণ করে,
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> স্থূলকর্ণং স্থূলতনুং গজেন্দ্রবদনং লম্বোদরং সুন্দরম্।<br>
+                প্রস্যন্দন্মদবন্ধলুব্ধমধুপব্যালালগণ্ডস্থলম্।।<br>
+                রোঘাতিবিঘাতিরাতিরুধিরৈঃ সিন্দূররেশোভাকরম্।<br>
+                বন্দেশিলাসুতাসুতং গণপতিং সিদ্ধিপ্রদং কামদম্।।<br><br>
+                
+                <div class="instruction">পুষ্পটি ঘটে। নাহলে স্থাপিত তাম্রপাত্রে দিতে হবে।</div>
+            </div>
+            
+            <h3>আবাহন</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ভূর্ভুবঃ স্বঃ গণপতে ইহাগচ্ছ ইহাগচ্ছ, ইহতিষ্ঠ ইহতিষ্ঠ, ইহসন্নিরোধি, ইহসন্নিরুধ্যস্ব,<br>
+                অত্রাস্তিষ্ঠানং কুরু মম পূজাং গৃহাণ।।
+            </div>
+            
+            <h3>ষোপচার পূজা</h3>
+            <div class="mantra">
+                এতৎ পাদ্যং <span class="om">ওঁ</span> গাং গণেশায় নমঃ।।<br>
+                এষঃ অর্ঘ্যঃ <span class="om">ওঁ</span> গাং গণেশায় নমঃ।।<br>
+                ইদম্ আচমনীয়ম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এতৎ স্নানীয়ম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এষঃ গন্ধঃ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এতৎ সচন্দনপুষ্পম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।<br>
+                এতৎ সচন্দনতুলসীপত্রম্<br>
+                নমস্তে বহুরূপায় বিষ্ণবে পরমাত্মনে স্বাহা।।<br>
+                এষঃ ধূপঃ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এষঃ দীপঃ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।<br>
+                এতৎ সোপকর্ণগভোগনেবেদ্যম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                ইদম্ পানার্থোদকম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এতৎ পুনরাচমনীয়ম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এতৎ তাবূলম্ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।<br>
+                এষঃ সচন্দনপুষ্পাঞ্জলিঃ <span class="om">ওঁ</span> শ্রী বিষ্ণবে নারায়ণায় নমঃ।।
+            </div>
+            
+            <h3>প্রণাম</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ত্রিলোক্যপূজিতঃ শ্রীমান্ সদা বিজয়বর্ধনঃ।<br>
+                শান্তিং কুরু গদাপাণে নারায়ণ নমোঽস্তু তে।।<br><br>
+                
+                <span class="om">ওঁ</span> নমো ব্রহ্মণ্যদেবায় গোব্রাহ্মণহিতায় চ।<br>
+                জগদ্ধিতায় কৃষ্ণায় গোবিন্দায় নমো নমঃ।।
+            </div>
+        </div>
+
+        <!-- শিব পূজা: ষোপচার -->
+        <div class="section" id="shivpuja">
+            <h2>শিব পূজা: ষোপচার</h2>
+            
+            <h3>করনযাস</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> শাং অঙ্গুষ্ঠাভ্যাং নমঃ।<br>
+                <span class="om">ওঁ</span> শীং তর্জনীভ্যাং স্বাহা।<br>
+                <span class="om">ওঁ</span> শূং মধ্যমাভ্যাং বষট্।<br>
+                <span class="om">ওঁ</span> শিং অনামিকাভ্যাং হুম্।<br>
+                <span class="om">ওঁ</span> শৌং কনিষ্ঠাভ্যাং বৌষট্।<br>
+                <span class="om">ওঁ</span> শঃ করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্।
+            </div>
+            
+            <h3>অঙ্গনযাস</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> শাং হৃদয়ায় নমঃ।<br>
+                <span class="om">ওঁ</span> শীং শিরসে স্বাহা।<br>
+                <span class="om">ওঁ</span> শূং শিখায়ে বষট্।<br>
+                <span class="om">ওঁ</span> শিং কবচায় হুম্।<br>
+                <span class="om">ওঁ</span> শৌং নেত্রত্রয়ায় বৌষট্।<br>
+                <span class="om">ওঁ</span> শঃ করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্।
+            </div>
+            
+            <h3>ধ্যান</h3>
+            <div class="instruction">
+                কূর্মমুদ্রায় পুষ্প গ্রহণ করে,
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ধ্যায়েন্নিত্যং মহেশং রজতগিরিনিভং চারুচন্দ্রাবতংসং<br>
+                রত্নাকল্পোজ্জ্বলাঙ্গং পরশুমৃগবরাভীতিহস্তং প্রসন্নম্।<br>
+                পদ্মাসীনং সমন্তাৎস্তুতমমরগণৈর্ব্যাঘ্রকৃত্তিং বসানং<br>
+                বিশ্বাদ্যং বিশ্ববীজং নিখিলভয়হরং পঞ্চবক্ত্রং ত্রিনেত্রম্।।<br><br>
+                
+                <div class="instruction">পুষ্পটি ঘটে / সামনে স্থাপিত তাম্রপাত্রে দিতে হবে।</div>
+            </div>
+            
+            <h3>আবাহন</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> পিনাকধৃক্ ইহাগচ্ছ ইহাগচ্ছ, ইহতিষ্ঠ ইহতিষ্ঠ, ইহসন্নিরোধি, ইহসন্নিরুধ্যস্ব, অত্রাস্তিষ্ঠানং<br>
+                কুরুমম পূজাং গৃহাণ।।
+            </div>
+            
+            <h3>ষোপচার পূজা</h3>
+            <div class="mantra">
+                এতৎ পাদ্যং <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এষঃ অর্ঘ্যঃ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                ইদম্ আচমনীয়ম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতৎ স্নানীয়ম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এষঃ গন্ধঃ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতৎ সচন্দনপুষ্পম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতৎ সচন্দনবিল্বদলম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এষঃ ধূপঃ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এষঃ দীপঃ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতৎ সোপকর্ণগভোগনেবেদ্যম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                ইদম্ পানার্থোদকম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতৎ পুনরাচমনীয়ম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতৎ তাবূলম্ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এষঃ সচন্দনপুষ্পবিল্বপত্রাঞ্জলিঃ <span class="om">ওঁ</span> নমঃ শিবায় নমঃ।।<br>
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> বৌর্যে নমঃ।।<br>
+                এতে গন্ধপুষ্পে <span class="om">ওঁ</span> অষ্টমূর্তিভ্যো নমঃ।।
+            </div>
+            
+            <h3>প্রণাম</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> নমঃ শিবায় শান্তায় কারণত্রয়হেতবে।<br>
+                নিবেদ্যামি চাত্মানং ত্বং গতিঃ পরমেশ্বরঃ।।<br><br>
+                
+                <span class="om">ওঁ</span> নমস্তুভ্যং বিরূপাক্ষ নমস্তে দিব্যচক্ষুষে।<br>
+                নমঃ পিনাকহস্তায় বজ্রহস্তায় তে নমঃ।।
+            </div>
+        </div>
+
+        <!-- জয়দুর্গা পূজা: ষোপচার -->
+        <div class="section" id="durgapuja">
+            <h2>জয়দুর্গা পূজা: ষোপচার</h2>
+            
+            <h3>করনযাস</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> হ্রাং অঙ্গুষ্ঠাভ্যাং নমঃ।<br>
+                <span class="om">ওঁ</span> হ্রীং তর্জনীভ্যাং স্বাহা।<br>
+                <span class="om">ওঁ</span> হ্রূং মধ্যমাভ্যাং বষট্।<br>
+                <span class="om">ওঁ</span> হ্রিং অনামিকাভ্যাং হুম্।<br>
+                <span class="om">ওঁ</span> হ্রৌং কনিষ্ঠাভ্যাং বৌষট্।<br>
+                <span class="om">ওঁ</span> হ্রঃ করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্।
+            </div>
+            
+            <h3>অঙ্গনযাস</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> হ্রাং হৃদয়ায় নমঃ।<br>
+                <span class="om">ওঁ</span> হ্রীং শিরসে স্বাহা।<br>
+                <span class="om">ওঁ</span> হ্রূং শিখায়ে বষট্।<br>
+                <span class="om">ওঁ</span> হ্রিং কবচায় হুম্।<br>
+                <span class="om">ওঁ</span> হ্রৌং নেত্রত্রয়ায় বৌষট্।<br>
+                <span class="om">ওঁ</span> হ্রঃ করতলপৃষ্ঠাভ্যাং অস্ত্রায় ফট্।
+            </div>
+            
+            <h3>ধ্যান</h3>
+            <div class="instruction">
+                কূর্মমুদ্রায় পুষ্প গ্রহণ করে,
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> কালাভ্রাভাং কটাক্ষরতিকুলভয়দাং মৌলিবদ্ধেন্দুরেখাম্।<br>
+                শঙ্খং চক্রং কৃপাণং ত্রিশিখমপি করৈরুদ্বহন্তীং ত্রিনেত্রাম্।।<br>
+                সিংহস্কন্ধাধিরূঢাং ত্রিভুবনমখিলং তেজসা পূরয়ন্তীম্।<br>
+                ধ্যায়েদ্দুর্গাং জয়াখ্যাং ত্রিদশপরিবৃতাং সেবিতাং সিদ্ধিকামৈঃ।।<br><br>
+                
+                <div class="instruction">পুষ্পটি ঘটে / সামনে স্থাপিত তাম্রপাত্রে দিতে হবে।</div>
+            </div>
+            
+            <h3>আবাহন</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> ভূর্ভুবঃ স্বঃ শ্রীশ্রী জয়দুর্গাদেবী ইহাগচ্ছ ইহাগচ্ছ, ইহতিষ্ঠ ইহতিষ্ঠ ইহসন্নিরোধি,<br>
+                ইহসন্নিরুধ্যস্ব, অত্রাস্তিষ্ঠানং কুরু মম পূজাং গৃহাণ।।
+            </div>
+            
+            <h3>ষোপচার পূজা</h3>
+            <div class="mantra">
+                এতৎ পাদ্যং <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এষঃ অর্ঘ্যঃ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                ইদম্ আচমনীয়ম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এতৎ স্নানীয়ম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এষঃ গন্ধঃ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এতৎ সচন্দনপুষ্পম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এতৎ সচন্দনবিল্বদলম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।<br>
+                এষঃ ধূপঃ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এষঃ দীপঃ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এতৎ সোপকর্ণগভোগনেবেদ্যম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                ইদম্ পানার্থোদকম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এতৎ পুনরাচমনীয়ম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।<br>
+                এতৎ তাবূলম্ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।<br>
+                এষঃ সচন্দনপুষ্পাঞ্জলিঃ <span class="om">ওঁ</span> হ্রীং জয়দুর্গায়ে নমঃ।।
+            </div>
+            
+            <h3>প্রণাম</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> সর্বমঙ্গলমঙ্গলয়ে শিবে সর্বার্থসাধিকে।<br>
+                শরণ্যে ত্র্যম্বকে গৌরি নারায়ণি নমোঽস্তু তে।।
+            </div>
+        </div>
+
+        <!-- কালী পূজা -->
+        <div class="section" id="kalipuja">
+            <h2>কালী পূজা</h2>
+            
+            <div class="instruction">
+                (করজোড়ে নিচের ধ্যান মন্ত্র পাঠ করুন)
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> শবারূঢাং মহাভীমাং ঘোরদংষ্ট্রাং গরপ্রদাম্।<br>
+                হাস্যযুক্তাং ত্রিনেত্রাং চ কপালকর্ত্রিকাকরাম্।।<br>
+                মুক্তকেশীং লোলজিহ্বাং পিবন্তীং রুধিরং মুহুঃ।<br>
+                চতুর্বাহুযুতাং দেবীং বরাভয়করাং স্মরেৎ।।
+            </div>
+            
+            <h3>মায়ের গায়ত্রী মন্ত্রঃ</h3>
+            <div class="instruction">
+                (গায়ত্রী দ্বারা মাতৃমন্ত্র জাগ্রত বা শক্তিকালী করুন)
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> কালিকায়ে বিদ্মহে শ্মশানবাসিনে ধীমহি তন্নো ঘোরে প্রচোদয়াৎ।<br><br>
+                
+                <div class="instruction">(১০ বার জপ করুন)</div>
+            </div>
+            
+            <div class="instruction">
+                এর পর নিচের মন্ত্রে হাতে একটু জল নিয়ে জপবিসর্জন করুন
+            </div>
+            <div class="mantra">
+                <span class="om">ওঁ</span> গুহ্যাতিগুহ্যগোপ্ত্রীং ত্বাং গৃহাণাস্মৎকৃতং জপম্।<br>
+                সিদ্ধিভবতু মে দেবি ত্বৎপ্রসাদাৎ সুরেশ্বরি।।
+            </div>
+            
+            <h3>এবার পঞ্চোপচারে দেবীর পূজা করুন</h3>
+            <div class="mantra">
+                ক্রীং এষ গন্ধঃ শ্রীমদ্দক্ষিণাকালিকায়ে নমঃ।<br>
+                ক্রীং এতানি পুষ্পাণি শ্রীমদ্দক্ষিণাকালিকায়ে নমঃ।<br>
+                ক্রীং এষ ধূপঃ শ্রীমদ্দক্ষিণাকালিকায়ে নমঃ।<br>
+                ক্রীং এষ দীপঃ শ্রীমদ্দক্ষিণাকালিকায়ে নমঃ।<br>
+                ক্রীং এতৎ নিবেদ্যং শ্রীমদ্দক্ষিণাকালিকায়ে নমঃ।
+            </div>
+            
+            <h3>মা কালীর প্রণাম মন্ত্র</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> সর্বমঙ্গলমঙ্গলয়ে শিবে সর্বার্থসাধিকে।<br>
+                শরণ্যে ত্র্যম্বকে গৌরী নারায়ণি নমোঽস্তু তে।।<br><br>
+                
+                সৃষ্টিস্থিতিবিনাশানাং শক্তিভূতে সনাত্তনি।<br>
+                গুণাশ্রয়ে গুণময়ি নারায়ণি নমোঽস্তু তে।।<br><br>
+                
+                <span class="om">ওঁ</span> শরণাগতদীনার্তপরিত্রাণপরায়ণে।<br>
+                সর্বস্যার্তিহরে দেবি নারায়ণি নমোঽস্তু তে।।<br><br>
+                
+                <span class="om">ওঁ</span> জয়ন্তী মঙ্গলা কালী ভদ্রকালী কপালিনী।<br>
+                দুর্গা শিবা ক্ষমা ধাত্রী স্বাহা স্বধা নমোঽস্তু তে।।
+            </div>
+        </div>
+
+        <!-- শ্রীশ্রীবজরংবলী পূজার মন্ত্র -->
+        <div class="section" id="hanumanpuja">
+            <h2>শ্রীশ্রীবজরংবলী পূজার মন্ত্র</h2>
+            
+            <div class="mantra">
+                ১। <span class="om">ওঁ</span> অঞ্জনীসূতায় বিদ্মহে পবনপুত্রায় ধীমহি তন্নো হনুমান্ প্রচোদয়াৎ।।<br><br>
+                
+                ২। <span class="om">ওঁ</span> বায়ুপুত্রায় বিদ্মহে মহাবীরায় ধীমহি অঞ্জনীপুত্রায় চিরঞ্জীবে তন্নো হনুমান্<br>
+                প্রচোদয়াৎ।। <span class="om">ওঁ</span> হং হনূমতে রুদ্রাত্মকায় হুং ফট্।
+            </div>
+            
+            <h3>হনুমানের ধ্যান</h3>
+            <div class="mantra">
+                <span class="om">ওঁ</span> মহাশৈলং সমুৎপাট্য রাবণং রাবণং প্রতি।<br>
+                তিষ্ঠ তিষ্ঠ রবে দুষ্ট ঘোরত্রাবং সমুৎসৃজন্।<br>
+                লাঙ্গুলাগ্নিপ্রদীপ্তাস্যং লক্ষাগ্নিসারুপং ভৈদ্রম্।<br>
+                কালাগ্নিকলমোপমং জ্বলদগ্নিসমন্নেত্রম্।।<br>
+                সূর্যকোটিসমপ্রভং অঙ্গদাদ্যৈর্মহাবীরৈঃ।<br>
+                বেষ্টিতং রুদ্ররূপেণ ধ্যায়েৎ পবনসুতকম্।।
+            </div>
+            
+            <h3>প্রণাম মন্ত্র</h3>
+            <div class="mantra">
+                অতুলিতবলধামং হেমশৈলাভদেহং<br>
+                দনুজবনকৃশানুং জ্ঞানিনামগ্রগণ্যম্।<br>
+                সকলগুণনিধানং বানরাণামধীশং<br>
+                রঘুপতিপ্রিয়ভক্তং বাতজাতং নমামি।।
+            </div>
+            
+            <h3>হনুমানজির ১২টি নাম</h3>
+            <div class="mantra">
+                ১। <span class="om">ওঁ</span> হনুমান্ নমঃ।<br>
+                ২। <span class="om">ওঁ</span> অঞ্জনীসূত নমঃ।<br>
+                ৩। <span class="om">ওঁ</span> বায়ুপুত্র নমঃ।<br>
+                ৪। <span class="om">ওঁ</span> মহাবল নমঃ।<br>
+                ৫। <span class="om">ওঁ</span> রামেষ্ঠ নমঃ।<br>
+                ৬। <span class="om">ওঁ</span> ফাল্গুনসখ নমঃ।<br>
+                ৭। <span class="om">ওঁ</span> পিঙ্গাক্ষ নমঃ।<br>
+                ৮। <span class="om">ওঁ</span> অমিতবিক্রম নমঃ।<br>
+                ৯। <span class="om">ওঁ</span> উদধিক্রমণ নমঃ।<br>
+                ১০। <span class="om">ওঁ</span> সীতাশোকবিনাশন নমঃ।<br>
+                ১১। <span class="om">ওঁ</span> লক্ষ্মণপ্রাণদাতা নমঃ।<br>
+                ১২। <span class="om">ওঁ</span> দশগ্রীবদর্পহা নমঃ।
+            </div>
+        </div>
+
+        <!-- ভোগ নিবেদন পদ্ধতি -->
+        <div class="section" id="bhognivedan">
+            <h2>ভোগ নিবেদন পদ্ধতি</h2>
+            
+            <div class="instruction">
+                ভোগ নিবেদন পাত্রে একটি করে তুলসী (দেবদেবী ভেদে তুলসীপাতা বর্জনীয়) পাতা<br>
+                দিতে হবে। ভোগ নিবেদন পাত্রের পাশে গ্লাসে জল দিতে হবে, কর্পূর দিতে পারলে ভাল<br>
+                হয়। ভোগ নিবেদনে আপনার গুরুপ্রদত্ত দীক্ষামন্ত্র/পঞ্চতত্ত্ব/হরেকৃষ্ণ মহামন্ত্র কমপক্ষে ১০<br>
+                বার (প্রতি পাত্রের জন্য) জপ করুন এবং পূর্বের মতো বীজমন্ত্র উচ্চারণ করে ফুল, জল<br>
+                অর্পণ করুন।
+            </div>
+            
+            <h3>নিবেদনের প্রাণাম মন্ত্র</h3>
+            <div class="mantra">
+                প্রাণায় স্বাহা<br>
+                অপানায় স্বাহা<br>
+                ব্যানায় স্বাহা<br>
+                উদানায় স্বাহা<br>
+                সমানায় স্বাহা<br>
+                ব্রহ্মণে নমঃ<br><br>
+                
+                <span class="om">ওঁ</span> প্রাণায় স্বাহা <span class="om">ওঁ</span> অপানায় স্বাহা <span class="om">ওঁ</span> ব্যানায় স্বাহা <span class="om">ওঁ</span> উদানায় স্বাহা <span class="om">ওঁ</span> সমানায় স্বাহা <span class="om">ওঁ</span><br>
+                ব্রহ্মণে নমঃ।<br><br>
+                
+                এতৎ সোপকর্ণম্ অন্নং নিবেদ্যং <span class="om">ওঁ</span> শ্রীশ্রীদেবায় / শ্রীশ্রীদেব্যে নমঃ। <div class="instruction">(নিবেদ্যে ফুল দিতে<br>
+                হবে)</div>।
+            </div>
+        </div>
+
+        <!-- অন্যান্য দেবদেবীর পূজা -->
+        <div class="section" id="anyapuja">
+            <h2>অন্যান্য দেবদেবীর পূজা</h2>
+            
+            <div class="mantra">
+                <span class="om">ওঁ</span> এতে গন্ধপুষ্পে আদিত্যাদিনবগ্রহেভ্যো নমঃ।<br>
+                <span class="om">ওঁ</span> এতে গন্ধপুষ্পে ইন্দ্রাদিদশদিকপালেভ্যো নমঃ।<br>
+                <span class="om">ওঁ</span> এতে গন্ধপুষ্পে কালয়াদিদশমহাবিদ্যাভ্যো নমঃ।<br>
+                <span class="om">ওঁ</span> এতে গন্ধপুষ্পে মৎস্যাদিদশাবতারেভ্যো নমঃ।<br>
+                <span class="om">ওঁ</span> এতে গন্ধপুষ্পে সর্বেভ্যো দেবেভ্যো নমঃ।<br>
+                <span class="om">ওঁ</span> এতে গন্ধপুষ্পে সর্বাভ্যো দেবীভ্যো নমঃ।
+            </div>
+        </div>
+
+        <!-- শান্তি মন্ত্র পাঠ -->
+        <div class="section" id="shanti">
+            <h2>শান্তি মন্ত্র পাঠ</h2>
+            
+            <div class="instruction">
+                একটি পাত্রে সামান্য জল নিয়ে তাহাতে চন্দন পুষ্প বেলপাতা দিয়ে জলের তিটা দিতে<br>
+                দিতে পাঠ করুন।
+            </div>
+            
+            <div class="mantra">
+                <span class="om">ওঁ</span> স্বস্তি নঃ ইন্দ্রো বৃদ্ধশ্রবাঃ।<br>
+                স্বস্তি নঃ পূষা বিশ্বেবেদাঃ।<br>
+                স্বস্তি নস্তার্ক্ষ্য অরিষ্টনেমিঃ।<br>
+                স্বস্তি নো বৃহস্পতির্দাতু।।<br><br>
+                
+                দ্যৌঃ শান্তিরন্তরিক্ষং শান্তিঃ।<br>
+                পৃথিবী শান্তিরাপঃ শান্তিঃ।<br>
+                ওষধয়ঃ শান্তিঃ বনস্পতয়ঃ শান্তিঃ।<br>
+                বিশ্বেদেবাঃ শান্তিঃ ব্রহ্ম শান্তিঃ।<br>
+                সর্বং শান্তিঃ শান্তিরেব শান্তিঃ।<br>
+                সা মা শান্তিরেধি।।<br><br>
+                
+                <span class="om">ওঁ</span> শান্তিরস্তু শিবাশ্চাস্তু বিনশ্যন্তু অশুভানি চ য়ৎ।<br>
+                এবং গতং পাপং তত্রৈব প্রতিবিচ্ছতু।<br>
+                <span class="om">ওঁ</span> শান্তিঃ <span class="om">ওঁ</span> শান্তিঃ <span class="om">ওঁ</span> শান্তিঃ।।
+            </div>
+        </div>
+
+        <!-- বিসর্জন -->
+        <div class="section" id="visarjan">
+            <h2>বিসর্জন</h2>
+            
+            <div class="mantra">
+                <span class="om">ওঁ</span> শান্তি নমো মহাদেব ক্ষমস্ব গতিয়া কিঞ্চিৎ জল দিয়া উত্তরশয়নে শোয়াইয়া দিবেন,<br>
+                সংহারমুদ্রায়।<br><br>
+                
+                <div class="instruction">একটি পুষ্প নিয়ে আবাহ করিতে করিতে ঐ দেবতা নিজের হৃদয়ে প্রবেশ করিলেন<br>
+                ভাবিয়া পুষ্পটি ফেলিয়া দিয়া হাত ধুইয়া ঈশান কোণে ত্রিকোণ মণ্ডল করিয়া নির্মাল্য লইয়া</div><br><br>
+                
+                <span class="om">ওঁ</span> নমশ্চণ্ডেশ্বরায় নমঃ মন্ত্রে মণ্ডলের মধ্যে দিবেন।।
+            </div>
+        </div>
+
+        <!-- দক্ষিণাবর্তয -->
+        <div class="section" id="dakshina">
+            <h2>দক্ষিণাবর্তয</h2>
+            
+            <div class="mantra">
+                এতস্মৈ কাঞ্চনমূল্যায় নমঃ (৩ বার)<br>
+                এতদত্রিপতয়ে শ্রী বিষ্ণবে নমঃ।<br>
+                এতৎ সম্প্রদানায় ব্রাহ্মণায় নমঃ।<br><br>
+                
+                <div class="instruction">(হাত জোড় করে বলিবে)</div>
+            </div>
+        </div>
+
+        <!-- শিব তাণ্ডব স্তোত্র -->
+        <div class="section" id="tandav">
+            <h2>শিব তাণ্ডব স্তোত্র</h2>
+            
+            <div class="mantra">
+                জটা টবী গলজ্জল প্রবাহ পাবিতস্থলে (পাবিতঃ থলে<br>
+                গলে অবলম্ব্য লম্বিতাঁ ভুজঙ্গ তুঙ্গ মালিকাম্।<br>
+                ডমড্ ডমড্ ডমড্ ডমদ্ধিনাদ বড্ড মর্ভয়ং<br>
+                চকার চণ্ড তাণ্ডবং তানাতু নঃ শিবঃ শিবম্ ॥১॥<br><br>
+                
+                জটা কাটাহ সম্ভ্রম ভ্রমদ্ ভলিম্প নির্ঝরি<br>
+                বিললাল বীচি বল্লরী বিরাজমান মূর্ধনি।<br>
+                ধগদ্ ধগদ্ ধগজ্ জ্বল ললাট পট্ট পাবিকে<br>
+                কিশোর চন্দ্র শেখরে রতিঃ প্রতিক্ষণং মম ॥২॥<br><br>
+                
+                ধরা ধরেন্দ্র নন্দিনী বিলাস বন্ধু বন্ধুর<br>
+                স্ফুরদ্দিগন্ত সন্তত প্রমোদ মান মানসে।<br>
+                কৃপা কাটাক্ষ ধোরণী নিরুদ্ধ দুর্ধর আপদি<br>
+                ক্বচিদ্ দিগম্বরে মনা বিলোনাদ ধর্মতু বস্তুনি ॥৩॥<br><br>
+                
+                জটা ভুজঙ্গ পিঙ্গল স্ফুরৎ ফণা মণি প্রভা<br>
+                কদম্ব কুঙ্কুম দ্রব প্রলিপ্ত দিগ্ বধূ মুখে।<br>
+                মদান্ধ সিন্ধুর স্ফুরত্ত ত্বগুত্তরীয ধমেদুরে (স্বগ উত্তরীয ধমেদুরে)<br>
+                মনো বিনোদ মদ্ভূতং বিবর্তু ভূতিভর্তরিঃ ॥৪॥<br><br>
+                
+                সহস্র লোচন প্রভৃত্য শেষ লেখ শেখর_<br>
+                প্রসূন ধূলি ধোরণী বিধূসরাঙ্গ ঘ্রিপীঠভূঃ।<br>
+                ভুজঙ্গ রাজ মাল্যা নিবদ্ধ জাট জুটকঃ<br>
+                শ্রিয়ৈ চিরায় জায়তাং চকোর বন্ধু শেখরঃ ॥৫॥<br><br>
+                
+                ললাট চত্বর জ্বলদ্ ধনঞ্জয স্ফুলিঙ্গভা_<br>
+                নিপীত পঞ্চ সায়কং নমনি ল্লিম্প নায়কম্।<br>
+                সুধা মযূখ লেখ্যা বিরাজ মান শেখর<br>
+                মহাকপালি সম্পদে শিরোজটালমস্তু নঃ ॥৬॥<br><br>
+                
+                করাল ভাল পট্টিকা ধগদ্ ধগদ্ ধগজ্ জ্বল্ (জ্বল্ল্লল্ল্লপ)<br>
+                ধনঞ্জয আহুতিকৃত প্রচণ্ড পঞ্চ সায়কে।<br>
+                ধরাধরেন্দ্র নন্দিনী কুচাগ্র চিত্র পত্রক<br>
+                প্রকপ ননক শাসিপিন ত্রিলোচনে রতি মম ॥৭॥<br><br>
+                
+                নবীন মেঘ মণ্ডলী নিরুদ্ধ দুর্ধর স্ফুরৎ—<br>
+                কুহুনিশী থিনী তমঃ প্রবন্ধবদ্ধ কন্ধরঃ।<br>
+                নিলিম্প নির্ঝরি ধরস্ত নোতু কৃত্তি সিন্ধুরঃ<br>
+                কালানি ধান বন্ধুরঃ শ্রিয়ং জগদ্ ধুরন্ধরঃ ॥৮॥<br><br>
+                
+                প্রফুল্ল নীল পঙ্কজ প্রপঞ্চ কালিম প্রভা_<br>
+                বলিম্বি কণ্ঠ কন্থলী রুচি প্রবদ্ধ কন্ধরম্।<br>
+                স্মরশ্চিদং পুরশ্চিদং ভবশ্চিদং মখশ্চিদং<br>
+                গজশ্চিদ আন্ধকশ্চিদং তমন্ত কশ্চিদং ভজে ॥৯॥<br><br>
+                
+                অখর্ব সর্ব মঙ্গল কলা কদম্ব মঞ্জরী_<br>
+                রসপ্র বাহ মাধুরী বিজৃম্ভণা মধুব্রতম্।<br>
+                স্মরান্তকং পুরান্তকং ভবান্তকং মখান্তক<br>
+                গজান্তকান্ধকান্তকং তমন্তকান্তকং ভজে ॥১০॥<br><br>
+                
+                জয় ত্বদ ভ্র বিভ্রম ভ্রমদ্ ভুজঙ্গম অশ্বসদ্_<br>
+                বিনিগর্মিৎ ক্রম স্ফুরত্ করাল ভাল হব্য ওয়াট।<br>
+                ধিমিদ্ ধিমিদ্ ধিমিদ্ ধ্বনি মৃদঙ্গ তুঙ্গ মঙ্গল—<br>
+                ধ্বনি ক্রম প্রবর্তিত প্রচণ্ড তাণ্ডবঃ শিবঃ ॥১১॥<br><br>
+                
+                দৃষদ্ বিচিত্র তলপূর্ভুজঙ্গ মৌলি কস্রজার<br>
+                গরিষ্ঠ রত্ন লোষ্ঠযঃ সুহৃদ্ বিপক্ষ পক্ষযঃ।<br>
+                তৃণার বিন্দ চক্ষুষোঃ প্রজা মহী মহেন্দ্রযঃ<br>
+                সম প্রবৃত্তিকঃ কদা সদাশিবং ভজামযহম্ ॥১২॥<br><br>
+                
+                কদা নিলিম্প নির্ঝরি নিকুঞ্জ কোটরে বাসন<br>
+                বিমুক্ত দুর্মতিঃ সদা শিরঃস্থ মঞ্জলি বহন।<br>
+                বিমুক্ত লোল লোচনা ললাম ভাল লাগ্নকঃ<br>
+                শিবেতি মন্ত্র মুচ্চরণ কদা সুখী ভবামযহম্ ॥১৩॥<br><br>
+                
+                ইমং হি নিত্যমেভ মুক্তমুত্তমোত্তমম স্তবং<br>
+                (ইমং হি নিত্যম এভ উদ্যম উমেোত্তমম স্তবং)<br>
+                পঠন্ স্মরন্ ব্রুবন্ নরো বিশুদ্ধিমেতি সন্ততম্।<br>
+                হরে গুরৌ সুভক্তিমাশু যাতি নান্যথা গতি<br>
+                বিমোহনং হি দেহিনাং সুশঙ্করস্য চিন্তনম্ ॥১৪॥
+            </div>
+        </div>
+
+        <!-- পূজার্বসান -->
+        <div class="section" id="pujawasan">
+            <h2>পূজার্বসান (পূজা অবসান) সময়ে দেবস্তুতিং</h2>
+            
+            <div class="mantra">
+                যঃ শত্রুপূজন পথং পাঠতি প্রদোষে৷৷<br>
+                তস্য স্থিরাং গৃহ গজেন্দ্রতুরগ যুক্তাং<br>
+                লক্ষ্মীম সদৈব সুমুখীম প্রদদাতি শঙ্কুঃ ॥১৫৷৷
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>সাধারণ পূজা পদ্ধতি - সম্পূর্ণ মন্ত্র সংকলন</p>
+            <p>ॐ শান্তিঃ শান্তিঃ শান্তিঃ</p>
+        </div>
+    </div>
+
+    <div class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</div>
+
+    <script>
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const sections = document.querySelectorAll('.section');
+
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            sections.forEach(section => {
+                const text = section.textContent.toLowerCase();
+                const mantras = section.querySelectorAll('.mantra, .instruction');
+                
+                // Remove previous highlights
+                mantras.forEach(mantra => {
+                    mantra.innerHTML = mantra.innerHTML.replace(/<span class="highlight">(.*?)<\/span>/gi, '$1');
+                });
+                
+                if (searchTerm && text.includes(searchTerm)) {
+                    section.style.display = 'block';
+                    
+                    // Highlight matching text
+                    mantras.forEach(mantra => {
+                        const content = mantra.innerHTML;
+                        const regex = new RegExp(`(${searchTerm})`, 'gi');
+                        mantra.innerHTML = content.replace(regex, '<span class="highlight">$1</span>');
+                    });
+                } else if (searchTerm) {
+                    section.style.display = 'none';
+                } else {
+                    section.style.display = 'block';
+                }
+            });
+        });
+
+        // Navigation functionality
+        function navigateToSection(sectionId) {
+            if (sectionId) {
+                const section = document.getElementById(sectionId);
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        // Back to top button
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Print functionality
+        function printPage() {
+            window.print();
+        }
+    </script>
+</body>
+</html>
